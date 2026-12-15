@@ -1,0 +1,1560 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Bah Management Solutions (SL) Ltd</title>
+<meta name="description" content="Bah Management Solutions provides practical consultancy, business support and professional skills training in Sierra Leone.">
+
+<style>
+:root {
+    --navy: #142d78;
+    --navy-dark: #07183f;
+    --orange: #f58220;
+    --white: #ffffff;
+    --light: #f4f6fb;
+    --text: #25304a;
+    --green: #25D366;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 75px 8%;
+    background:
+        linear-gradient(120deg, rgba(7,24,63,.97), rgba(20,45,120,.88)),
+        url("images/bms-background.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 950px;
+    margin: auto;
+    animation: fadeUp 1s ease;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 55px;
+}
+
+.company-logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: var(--white);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: clamp(36px, 6vw, 68px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--orange);
+}
+
+.hero p {
+    color: var(--white);
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--orange);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--white);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: var(--orange);
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-top: 8px;
+}
+
+.section-heading p {
+    color: #667085;
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    padding: 75px 8%;
+    background: var(--white);
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content p {
+    color: #667085;
+    font-size: 17px;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+    padding: 80px 8%;
+    background: var(--light);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 32px 25px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--orange);
+    box-shadow: 0 5px 25px rgba(20,45,120,.08);
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(20,45,120,.15);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card ul {
+    list-style: none;
+}
+
+.service-card li {
+    padding: 8px 0;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+.service-card li::before {
+    content: "✓";
+    color: var(--orange);
+    font-weight: bold;
+    margin-right: 9px;
+}
+
+/* SERVICE ACTION BUTTONS */
+
+.service-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+.action-dropdown {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.action-button {
+    width: 100%;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 5px;
+    background: var(--navy);
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.action-button:hover,
+.action-button[aria-expanded="true"] {
+    background: var(--orange);
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    min-width: 165px;
+    background: white;
+    border-radius: 7px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+    overflow: hidden;
+    z-index: 100;
+}
+
+.dropdown-menu.show {
+    display: block;
+    animation: fadeUp .2s ease;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.dropdown-menu a:hover {
+    background: var(--light);
+    color: var(--orange);
+}
+
+.apply-button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: auto;
+    border-radius: 5px;
+    background: var(--orange);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.apply-button:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   EXPERIENCE & IMPACT
+========================= */
+
+.experience {
+    padding: 80px 8%;
+    background: var(--white);
+}
+
+.experience-intro {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.experience-intro p {
+    color: #667085;
+    margin-top: 12px;
+}
+
+.impact-block {
+    margin-bottom: 75px;
+}
+
+.impact-block:last-child {
+    margin-bottom: 0;
+}
+
+.impact-content {
+    max-width: 950px;
+    margin-bottom: 25px;
+}
+
+.impact-content h3 {
+    color: var(--navy);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.impact-content p {
+    color: #667085;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.impact-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-item {
+    flex: 1;
+    min-width: 145px;
+    background: var(--light);
+    border-left: 4px solid var(--orange);
+    border-radius: 7px;
+    padding: 18px;
+}
+
+.stat-item strong {
+    display: block;
+    color: var(--navy);
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.stat-item span {
+    display: block;
+    color: #667085;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.impact-label {
+    display: inline-block;
+    background: #fff1e5;
+    color: #bd5b0b;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.gallery-heading {
+    color: var(--navy);
+    font-size: 16px;
+    margin: 25px 0 13px;
+}
+
+/* SLIDING IMAGE GALLERIES */
+
+.photo-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    border-radius: 12px;
+    padding: 5px 0 12px;
+}
+
+.photo-track {
+    display: flex;
+    width: max-content;
+    gap: 15px;
+    animation: photoSlide 55s linear infinite;
+}
+
+.photo-slider:hover .photo-track {
+    animation-play-state: paused;
+}
+
+.photo-track img {
+    width: 270px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+
+@keyframes photoSlide {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.cta {
+    padding: 75px 8%;
+    text-align: center;
+    background: linear-gradient(120deg, var(--navy-dark), var(--navy));
+    color: var(--white);
+}
+
+.cta h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #e4e8f6;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   SOCIAL MEDIA
+========================= */
+
+.social-section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.social-section h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.social-section p {
+    color: #667085;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.social-link {
+    background: var(--navy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.social-link:hover {
+    background: var(--orange);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    padding: 75px 8%;
+    background: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.contact-card .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.contact-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.contact-card a {
+    color: #555f72;
+    font-size: 14px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    color: var(--orange);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 40px 8% 25px;
+    background: var(--navy-dark);
+    text-align: center;
+    color: white;
+}
+
+.footer-brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer-tagline {
+    color: var(--orange);
+    margin: 8px 0 20px;
+}
+
+.footer-address {
+    color: #d5dced;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.15);
+    margin-top: 25px;
+    padding-top: 18px;
+    font-size: 12px;
+    color: #c2cce0;
+}
+
+/* =========================
+   DESKTOP WHATSAPP BUTTON
+========================= */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1500;
+    background: var(--green);
+    color: white;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+.mobile-bottom-nav {
+    display: none;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 850px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 580px;
+        padding: 60px 6%;
+    }
+
+    .brand {
+        margin-bottom: 40px;
+    }
+
+    .brand h2 {
+        font-size: 20px;
+    }
+
+    .company-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .about,
+    .services,
+    .experience,
+    .cta,
+    .contact,
+    .social-section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+
+    .impact-content h3 {
+        font-size: 22px;
+    }
+
+    .photo-track img {
+        width: 230px;
+        height: 155px;
+    }
+}
+
+@media(max-width: 768px) {
+
+    body {
+        padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    }
+
+    .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: white;
+        border-top: 1px solid #e5e7eb;
+        padding: 9px 5px;
+        padding-bottom: calc(9px + env(safe-area-inset-bottom));
+        z-index: 2000;
+        box-shadow: 0 -3px 15px rgba(0,0,0,.08);
+    }
+
+    .mobile-bottom-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        text-decoration: none;
+        color: var(--navy);
+        font-size: 11px;
+        font-weight: 600;
+        min-height: 48px;
+    }
+
+    .mobile-bottom-nav a span {
+        font-size: 21px;
+    }
+
+    .mobile-bottom-nav a.active {
+        color: var(--orange);
+    }
+
+    .whatsapp-float {
+        display: none;
+    }
+
+    .service-actions {
+        gap: 8px;
+    }
+
+    .action-button {
+        font-size: 12px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HERO / HOME
+========================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="brand">
+            <img src="imagesbms-logo.png"
+                 alt="Bah Management Solutions Logo"
+                 class="company-logo">
+
+            <h2>Bah Management Solutions (SL) Ltd</h2>
+        </div>
+
+        <h1>
+            LET'S BUILD YOUR
+            <span>COMPETITIVE ADVANTAGE.</span>
+        </h1>
+
+        <p>
+            We provide practical consultancy, business support
+            and professional skills training to help organisations
+            grow and individuals advance.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#services" class="btn btn-primary">
+                Explore Our Services
+            </a>
+
+            <a href="https://wa.me/23230876334?text=Hello%20Bah%20Management%20Solutions"
+               target="_blank"
+               rel="noopener"
+               class="btn btn-outline">
+                Chat With Us
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <div class="section-heading">
+            <small>Who We Are</small>
+            <h2>Supporting Businesses. Developing People.</h2>
+        </div>
+
+        <p>
+            Bah Management Solutions (SL) Ltd is a Sierra Leonean
+            consulting firm supporting businesses, organisations
+            and professionals through practical consultancy,
+            business support and professional skills training.
+            We focus on strengthening organisational performance,
+            improving operational efficiency and developing the
+            skills needed to succeed in a competitive environment.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     OUR SERVICES
+========================= -->
+
+<section class="services" id="services">
+
+    <div class="section-heading">
+
+        <small>What We Do</small>
+
+        <h2>Our Core Services</h2>
+
+        <p>
+            Three integrated service areas designed to support
+            organisations and professionals.
+        </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+
+        <!-- CONSULTANCY -->
+
+        <div class="service-card">
+
+            <div class="service-icon">📊</div>
+
+            <h3>Consultancy</h3>
+
+            <ul>
+                <li>Financial Review & Auditing</li>
+                <li>Internal Control Systems</li>
+                <li>Management Systems</li>
+                <li>Business Development & Growth Strategy</li>
+                <li>Procurement & Supply Chain Management</li>
+                <li>Tax Administration & Advisory</li>
+            </ul>
+
+            <div class="service-actions">
+
+                <div class="action-dropdown">
+
+                    <button class="action-button"
+                            onclick="toggleDropdown('consultWhatsApp', this)"
+                            aria-expanded="false">
+                        WhatsApp ▾
+                    </button>
+
+                    <div class="dropdown-menu" id="consultWhatsApp">
+
+                        <a href="https://wa.me/23230876334?text=Hello%20BMS%2C%20I%20am%20interested%20in%20your%20consultancy%20services."
+                           target="_blank" rel="noopener">
+                            +232 30 876334
+                        </a>
+
+                        <a href="https://wa.me/23274873450?text=Hello%20BMS%2C%20I%20am%20interested%20in%20your%20consultancy%20services."
+                           target="_blank" rel="noopener">
+                            +232 74 873450
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="action-dropdown">
+
+                    <button class="action-button"
+                            onclick="toggleDropdown('consultEmail', this)"
+                            aria-expanded="false">
+                        Email ▾
+                    </button>
+
+                    <div class="dropdown-menu" id="consultEmail">
+
+                        <a href="mailto:bahmanagementsolution@gmail.com?subject=Consultancy%20Enquiry">
+                            Send an Enquiry
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUSINESS SUPPORT -->
+
+        <div class="service-card">
+
+            <div class="service-icon">💼</div>
+
+            <h3>Business Support</h3>
+
+            <ul>
+                <li>Business Registration</li>
+                <li>Regulatory Compliance</li>
+                <li>Business Automation</li>
+                <li>Software Installation & Support</li>
+                <li>Networking & CCTV Solutions</li>
+                <li>ISO 9001 Quality Management Support</li>
+            </ul>
+
+            <div class="service-actions">
+
+                <div class="action-dropdown">
+
+                    <button class="action-button"
+                            onclick="toggleDropdown('supportWhatsApp', this)"
+                            aria-expanded="false">
+                        WhatsApp ▾
+                    </button>
+
+                    <div class="dropdown-menu" id="supportWhatsApp">
+
+                        <a href="https://wa.me/23230876334?text=Hello%20BMS%2C%20I%20need%20business%20support."
+                           target="_blank" rel="noopener">
+                            +232 30 876334
+                        </a>
+
+                        <a href="https://wa.me/23274873450?text=Hello%20BMS%2C%20I%20need%20business%20support."
+                           target="_blank" rel="noopener">
+                            +232 74 873450
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="action-dropdown">
+
+                    <button class="action-button"
+                            onclick="toggleDropdown('supportEmail', this)"
+                            aria-expanded="false">
+                        Email ▾
+                    </button>
+
+                    <div class="dropdown-menu" id="supportEmail">
+
+                        <a href="mailto:bahmanagementsolution@gmail.com?subject=Business%20Support%20Enquiry">
+                            Send an Enquiry
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFESSIONAL SKILLS TRAINING -->
+
+        <div class="service-card">
+
+            <div class="service-icon">🎓</div>
+
+            <h3>Professional Skills Training</h3>
+
+            <ul>
+                <li>QuickBooks</li>
+                <li>Data Analytics with Excel</li>
+                <li>Microsoft Office Packages</li>
+                <li>Power BI</li>
+                <li>SPSS</li>
+                <li>STATA</li>
+            </ul>
+
+            <a href="https://forms.gle/RpdkvcQR9HTFXnM79"
+               target="_blank"
+               rel="noopener"
+               class="apply-button">
+                Apply for Training →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     OUR EXPERIENCE & IMPACT
+========================= -->
+
+<section class="experience" id="experience">
+
+    <div class="experience-intro">
+
+        <div class="section-heading">
+
+            <small>Our Track Record</small>
+
+            <h2>Our Experience & Impact</h2>
+
+        </div>
+
+        <p>
+            From developing professional skills to strengthening
+            organisational performance, we turn knowledge and
+            expertise into practical results.
+        </p>
+
+    </div>
+
+
+    <!-- PROFESSIONAL SKILLS TRAINING -->
+
+    <div class="impact-block">
+
+        <div class="impact-content">
+
+            <span class="impact-label">
+                PROFESSIONAL SKILLS TRAINING
+            </span>
+
+            <h3>Building Practical Skills. Developing Professionals.</h3>
+
+            <p>
+                Through our professional skills training programmes,
+                Bah Management Solutions has successfully completed
+                five training cohorts, equipping more than 210
+                participants with practical and relevant skills across
+                our six training areas: QuickBooks, Data Analytics
+                with Excel, Microsoft Office Packages, Power BI,
+                SPSS and STATA.
+            </p>
+
+            <p>
+                Our practical approach focuses on developing
+                competencies that participants can apply in their
+                workplaces, businesses and professional careers.
+            </p>
+
+
+            <div class="impact-stats">
+
+                <div class="stat-item">
+                    <strong>5</strong>
+                    <span>Completed Cohorts</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>210+</strong>
+                    <span>Participants Trained</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>6</strong>
+                    <span>Professional Training Courses</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <h4 class="gallery-heading">
+            A Look Into Our Training Activities
+        </h4>
+
+
+        <div class="photo-slider">
+
+            <div class="photo-track">
+
+                <!-- TEN TRAINING PHOTOGRAPHS -->
+
+                <img src="images/training-01.jpg" alt="BMS training session 1">
+                <img src="images/training-02.jpg" alt="BMS training session 2">
+                <img src="images/training-03.jpg" alt="BMS training session 3">
+                <img src="images/training-04.jpg" alt="BMS training session 4">
+                <img src="images/training-05.jpg" alt="BMS training session 5">
+                <img src="images/training-06.jpg" alt="BMS training session 6">
+                <img src="images/training-07.jpg" alt="BMS training session 7">
+                <img src="images/training-08.jpg" alt="BMS training session 8">
+                <img src="images/training-09.jpg" alt="BMS training session 9">
+                <img src="images/training-10.jpg" alt="BMS training session 10">
+
+                <!-- DUPLICATE SET FOR CONTINUOUS SLIDING -->
+
+                <img src="images/training-01.jpg" alt="" aria-hidden="true">
+                <img src="images/training-02.jpg" alt="" aria-hidden="true">
+                <img src="images/training-03.jpg" alt="" aria-hidden="true">
+                <img src="images/training-04.jpg" alt="" aria-hidden="true">
+                <img src="images/training-05.jpg" alt="" aria-hidden="true">
+                <img src="images/training-06.jpg" alt="" aria-hidden="true">
+                <img src="images/training-07.jpg" alt="" aria-hidden="true">
+                <img src="images/training-08.jpg" alt="" aria-hidden="true">
+                <img src="images/training-09.jpg" alt="" aria-hidden="true">
+                <img src="images/training-10.jpg" alt="" aria-hidden="true">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONSULTANCY AND BUSINESS SUPPORT -->
+
+    <div class="impact-block">
+
+        <div class="impact-content">
+
+            <span class="impact-label">
+                CONSULTANCY & BUSINESS SUPPORT
+            </span>
+
+            <h3>Supporting Organisations. Strengthening Performance.</h3>
+
+            <p>
+                Bah Management Solutions works with organisations
+                across different sectors, including non-governmental
+                organisations, government institutions and private-sector
+                businesses. Our work focuses on practical solutions
+                that strengthen financial management, improve internal
+                processes and support organisational effectiveness.
+            </p>
+
+            <p>
+                Among our organisational engagements, we have worked
+                with the West Africa Network for Peacebuilding (WANEP),
+                supporting financial and management review activities.
+                This experience reflects our commitment to helping
+                organisations assess their operations, strengthen
+                management practices and identify opportunities for
+                improvement.
+            </p>
+
+        </div>
+
+
+        <h4 class="gallery-heading">
+            Highlights From Our Consultancy & Business Support Activities
+        </h4>
+
+
+        <div class="photo-slider">
+
+            <div class="photo-track">
+
+                <!-- SIX CONSULTANCY PHOTOGRAPHS -->
+
+                <img src="images/consultancy-01.jpg" alt="BMS consultancy activity 1">
+                <img src="images/consultancy-02.jpg" alt="BMS consultancy activity 2">
+                <img src="images/consultancy-03.jpg" alt="BMS consultancy activity 3">
+                <img src="images/consultancy-04.jpg" alt="BMS consultancy activity 4">
+                <img src="images/consultancy-05.jpg" alt="BMS consultancy activity 5">
+                <img src="images/consultancy-06.jpg" alt="BMS consultancy activity 6">
+
+                <!-- DUPLICATE SET FOR CONTINUOUS SLIDING -->
+
+                <img src="images/consultancy-01.jpg" alt="" aria-hidden="true">
+                <img src="images/consultancy-02.jpg" alt="" aria-hidden="true">
+                <img src="images/consultancy-03.jpg" alt="" aria-hidden="true">
+                <img src="images/consultancy-04.jpg" alt="" aria-hidden="true">
+                <img src="images/consultancy-05.jpg" alt="" aria-hidden="true">
+                <img src="images/consultancy-06.jpg" alt="" aria-hidden="true">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CALL TO ACTION
+========================= -->
+
+<section class="cta">
+
+    <h2>Let's Build Your Competitive Advantage.</h2>
+
+    <p>
+        Whether you are growing an organisation or developing
+        your professional skills, BMS is ready to support you.
+    </p>
+
+    <a href="https://wa.me/23230876334?text=Hello%20Bah%20Management%20Solutions"
+       target="_blank"
+       rel="noopener"
+       class="btn btn-primary">
+        Start a Conversation
+    </a>
+
+</section>
+
+
+<!-- =========================
+     SOCIAL MEDIA
+========================= -->
+
+<section class="social-section" id="social">
+
+    <h2>Connect With BMS</h2>
+
+    <p>
+        Follow us for business insights, training opportunities
+        and company updates.
+    </p>
+
+    <div class="social-links">
+
+        <a href="https://www.facebook.com/YOUR_FACEBOOK_PAGE"
+           target="_blank"
+           rel="noopener"
+           class="social-link">
+            Facebook
+        </a>
+
+        <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"
+           target="_blank"
+           rel="noopener"
+           class="social-link">
+            Instagram
+        </a>
+
+        <a href="https://www.tiktok.com/@BMSOFFICIAL"
+           target="_blank"
+           rel="noopener"
+           class="social-link">
+            TikTok
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+
+        <small>Get in Touch</small>
+
+        <h2>Let's Connect</h2>
+
+        <p>
+            Contact us for consultancy, business support
+            and professional training enquiries.
+        </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+
+            <div class="icon">📍</div>
+
+            <h3>Our Office</h3>
+
+            <a href="https://maps.google.com/?q=6+Old+Railway+Line+Brookfields+Freetown"
+               target="_blank"
+               rel="noopener">
+                6 Old Railway Line,<br>
+                Brookfields, Freetown,<br>
+                Sierra Leone
+            </a>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <div class="icon">📞</div>
+
+            <h3>Call Us</h3>
+
+            <a href="tel:+23230876334">+232 30 876334</a>
+
+            <br>
+
+            <a href="tel:+23274873450">+232 74 873450</a>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <div class="icon">✉️</div>
+
+            <h3>Email Us</h3>
+
+            <a href="mailto:bahmanagementsolution@gmail.com">
+                bahmanagementsolution@gmail.com
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-brand">
+        Bah Management Solutions (SL) Ltd
+    </div>
+
+    <div class="footer-tagline">
+        Your Vision. Our Blueprint.
+    </div>
+
+    <div class="footer-address">
+
+        6 Old Railway Line, Brookfields, Freetown, Sierra Leone<br>
+
+        +232 30 876334 / +232 74 873450<br>
+
+        bahmanagementsolution@gmail.com
+
+    </div>
+
+    <div class="copyright">
+
+        © <span id="year"></span>
+        Bah Management Solutions (SL) Ltd.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     DESKTOP WHATSAPP BUTTON
+========================= -->
+
+<a href="https://wa.me/23230876334?text=Hello%20Bah%20Management%20Solutions%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with BMS on WhatsApp">
+    ☎
+</a>
+
+
+<!-- =========================
+     MOBILE BOTTOM NAVIGATION
+========================= -->
+
+<nav class="mobile-bottom-nav">
+
+    <a href="#home" class="active">
+        <span>⌂</span>
+        Home
+    </a>
+
+    <a href="#services">
+        <span>▦</span>
+        Services
+    </a>
+
+    <a href="#about">
+        <span>♙</span>
+        About
+    </a>
+
+    <a href="https://wa.me/23230876334?text=Hello%20Bah%20Management%20Solutions"
+       target="_blank"
+       rel="noopener">
+        <span>☏</span>
+        WhatsApp
+    </a>
+
+</nav>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+/* COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* SERVICE DROPDOWN */
+
+function toggleDropdown(id, button) {
+
+    const selectedMenu = document.getElementById(id);
+
+    const allMenus = document.querySelectorAll(".dropdown-menu");
+    const allButtons = document.querySelectorAll(".action-button");
+
+    const wasOpen = selectedMenu.classList.contains("show");
+
+    allMenus.forEach(menu => {
+        menu.classList.remove("show");
+    });
+
+    allButtons.forEach(btn => {
+        btn.setAttribute("aria-expanded", "false");
+    });
+
+    if (!wasOpen) {
+        selectedMenu.classList.add("show");
+        button.setAttribute("aria-expanded", "true");
+    }
+}
+
+
+/* CLOSE DROPDOWNS WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", function(event) {
+
+    if (!event.target.closest(".action-dropdown")) {
+
+        document.querySelectorAll(".dropdown-menu").forEach(menu => {
+            menu.classList.remove("show");
+        });
+
+        document.querySelectorAll(".action-button").forEach(button => {
+            button.setAttribute("aria-expanded", "false");
+        });
+    }
+
+});
+
+
+/* ACTIVE MOBILE NAVIGATION */
+
+const mobileLinks = document.querySelectorAll(
+    ".mobile-bottom-nav a[href^='#']"
+);
+
+const pageSections = document.querySelectorAll(
+    "#home, #services, #about"
+);
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                mobileLinks.forEach(link => {
+
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("href") === "#" + entry.target.id
+                    );
+
+                });
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.35
+    });
+
+    pageSections.forEach(section => {
+        observer.observe(section);
+    });
+
+}
+
+</script>
+
+</body>
+</html>
